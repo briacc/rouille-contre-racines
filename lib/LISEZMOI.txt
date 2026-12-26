@@ -1,0 +1,2 @@
+jsQR 1.4.0 : licence Apache 2.0, voir LICENCE-jsQR.txt. https://github.com/cozmo/jsQR
+qrcode-generator 2.0.4 : licence MIT, Kazuhiko Arase, voir l’en-tête de qrcode.js.
